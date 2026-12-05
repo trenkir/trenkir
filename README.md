@@ -1,4 +1,4 @@
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[straw](https://kitsakorina.straw.page)ㅤㅤ[rentry](https://rentry.co/11thdoctor)ㅤㅤ[ata](https://gord.atabook.org/)ㅤㅤ[tree](https://colormytree.me/2026/01M8PM7FQSJD1GA70BH5N9MVZE)
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[straw](https://kitsakorina.straw.page)ㅤ ㅤ[rentry](https://rentry.co/11thdoctor) ㅤㅤ[ata](https://gord.atabook.org/)  ㅤㅤ[tree](https://colormytree.me/2026/01M8PM7FQSJD1GA70BH5N9MVZE)
 <div align="center">
      ask me about kitsa korina or bully. I love talking about yaoi & music in gen! ♡
 </div>
